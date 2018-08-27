@@ -15,6 +15,7 @@
   1. [Semicolons](#semicolons)
   1. [Type Casting & Coercion](#type-coercion)
   1. [Naming Conventions](#naming-conventions)
+  1. [Comments](#comments)
 
 ## <a name='types'>Types</a>
 
@@ -587,3 +588,20 @@
     ``` 
 
     **[[⬆]](#TOC)**
+
+## Comments
+
+- Comments must be all in lower case
+- Comments start with -- and an empty space after it
+- Comments with the length greater than 80 characters must be written in separated lines
+
+```lua
+   
+   -- incorrect
+   -- This comment is wrong because it is too big to be written in just one line. Actually, this is a huge comment that makes this beatiful code looks ugly.
+   
+   -- correct
+   -- This is a good comment because when it starts to became large I continue the comment
+   -- in another line. It makes the code cleaner.
+
+```
