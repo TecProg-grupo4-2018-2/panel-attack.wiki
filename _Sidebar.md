@@ -1,4 +1,4 @@
 * **Policies**
-  * [Style Guide](Style Guide)
+  * [Style Guide](StyleGuide)
   * [Branches](Branches)
   * [Commits](Commits)
