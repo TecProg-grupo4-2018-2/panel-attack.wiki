@@ -1,14 +1,5 @@
 # Lua Style Guide
 
-This style guide contains a list of guidelines that we try to follow for our
-projects. It does not attempt to make arguments for the styles; its goal is
-to provide consistency across projects.
-
-Feel free to fork this style guide and change to your own
-liking, and file issues / pull requests if you have questions, comments, or if
-you find any mistakes or typos.
-
-
 ## <a name='TOC'>Table of Contents</a>
 
   1. [Types](#types)
@@ -26,14 +17,6 @@ you find any mistakes or typos.
   1. [Naming Conventions](#naming-conventions)
   1. [Accessors](#accessors)
   1. [Constructors](#constructors)
-  1. [Modules](#modules)
-  1. [File Structure](#file-structure)
-  1. [Testing](#testing)
-  1. [Performance](#performance)
-  1. [Resources](#resources)
-  1. [In the Wild](#in-the-wild)
-  1. [Contributors](#contributors)
-  1. [License](#license)
 
 ## <a name='types'>Types</a>
 
@@ -78,12 +61,12 @@ you find any mistakes or typos.
   - Use the constructor syntax for table property creation where possible.
 
     ```lua
-    -- bad
+    -- incorrect
     local player = {}
     player.name = 'Jack'
     player.class = 'Rogue'
 
-    -- good
+    -- correct
     local player = {
       name = 'Jack',
       class = 'Rogue'
@@ -93,14 +76,14 @@ you find any mistakes or typos.
   - Define functions externally to table definition.
 
     ```lua
-    -- bad
+    -- incorrect
     local player = {
       attack = function() 
       -- ...stuff...
       end
     }
 
-    -- good
+    -- correct
     local function attack()
     end
 
@@ -109,31 +92,17 @@ you find any mistakes or typos.
     }
     ```
 
-  - Consider `nil` properties when selecting lengths.
-    A good idea is to store an `n` property on lists that contain the length
-    (as noted in [Storing Nils in Tables](http://lua-users.org/wiki/StoringNilsInTables))
-
-    ```lua
-    -- nils don't count
-    local list = {}
-    list[0] = nil
-    list[1] = 'item'
-
-    print(#list) -- 0
-    print(select('#', list)) -- 1
-    ```
-
   - When tables have functions, use `self` when referring to itself.
 
     ```lua
-    -- bad
+    -- incorrect
     local me = {
       fullname = function(this)
         return this.first_name + ' ' + this.last_name
       end
     }
 
-    -- good
+    -- correct
     local me = {
       fullname = function(self)
         return self.first_name + ' ' + self.last_name
@@ -148,36 +117,21 @@ you find any mistakes or typos.
   - Use single quotes `''` for strings.
 
     ```lua
-    -- bad
+    -- incorrect
     local name = "Bob Parr"
 
-    -- good
+    -- correct
     local name = 'Bob Parr'
-
-    -- bad
-    local fullName = "Bob " .. self.lastName
-
-    -- good
-    local fullName = 'Bob ' .. self.lastName
     ```
 
   - Strings longer than 80 characters should be written across multiple lines 
     using concatenation. This allows you to indent nicely.
 
     ```lua
-    -- bad
+    -- incorrect
     local errorMessage = 'This is a super long error that was thrown because of Batman. When you stop to think about how Batman had anything to do with this, you would get nowhere fast.'
 
-    -- bad
-    local errorMessage = 'This is a super long error that \
-    was thrown because of Batman. \
-    When you stop to think about \
-    how Batman had anything to do \
-    with this, you would get nowhere \
-    fast.'
-
-
-    -- bad
+    -- incorrect
     local errorMessage = [[This is a super long error that
       was thrown because of Batman.
       When you stop to think about
@@ -185,7 +139,7 @@ you find any mistakes or typos.
       with this, you would get nowhere
       fast.]]
 
-    -- good
+    -- correct
     local errorMessage = 'This is a super long error that ' ..
       'was thrown because of Batman. ' ..
       'When you stop to think about ' ..
@@ -198,18 +152,18 @@ you find any mistakes or typos.
 
 
 ## <a name='functions'>Functions</a>
-  - Prefer lots of small functions to large, complex functions. [Smalls Functions Are Good For The Universe](http://kikito.github.io/blog/2012/03/16/small-functions-are-good-for-the-universe/).
+  - Prefer lots of small functions to large, complex functions.
 
   - Prefer function syntax over variable syntax. This helps differentiate
     between named and anonymous functions.
 
     ```lua
-    -- bad
+    -- incorrect
     local nope = function(name, options)
       -- ...stuff...
     end
 
-    -- good
+    -- correct
     local function yup(name, options)
       -- ...stuff...
     end
@@ -218,37 +172,14 @@ you find any mistakes or typos.
   - Never name a parameter `arg`, this will take precendence over the `arg` object that is given to every function scope in older versions of Lua.
 
     ```lua
-    -- bad
+    -- incorrect
     local function nope(name, options, arg) 
       -- ...stuff...
     end
 
-    -- good
+    -- correct
     local function yup(name, options, ...)
       -- ...stuff...
-    end
-    ```
-
-  - Perform validation early and return as early as possible.
-
-    ```lua
-    -- bad
-    local is_good_name = function(name, options, arg)
-      local is_good = #name > 3
-      is_good = is_good and #name < 30
-
-      -- ...stuff...
-
-      return is_bad
-    end
-
-    -- good
-    local is_good_name = function(name, options, args)
-      if #name < 3 or #name > 30 then return false end
-
-      -- ...stuff...
-
-      return true
     end
     ```
 
@@ -265,10 +196,10 @@ you find any mistakes or typos.
       age = 28
     }
 
-    -- bad
+    -- incorrect
     local isJedi = luke['jedi']
 
-    -- good
+    -- correct
     local isJedi = luke.jedi
     ```
 
@@ -297,25 +228,26 @@ you find any mistakes or typos.
     global variables to avoid polluting the global namespace.
 
     ```lua
-    -- bad
+    -- incorrect
     superPower = SuperPower()
 
-    -- good
+    -- correct
     local superPower = SuperPower()
     ```
 
-  - Assign variables at the top of their scope where possible. This makes it
-    easier to check for existing variables.
+  - Assign variables the nearest place possible from where you will use it. This makes it
+    easier to understand.
 
     ```lua
-    -- bad
-    local bad = function()
+    
+    -- incorrect
+    local function bad()
+      local name = getName()
+
       test()
       print('doing stuff..')
 
       //..other stuff..
-
-      local name = getName()
 
       if name == 'test' then
         return false
@@ -324,14 +256,15 @@ you find any mistakes or typos.
       return name
     end
 
-    -- good
+    -- correct
     local function good()
-      local name = getName()
 
       test()
       print('doing stuff..')
 
       //..other stuff..
+
+      local name = getName()
 
       if name == 'test' then
         return false
@@ -339,6 +272,7 @@ you find any mistakes or typos.
 
       return name
     end
+
     ```
 
     **[[⬆]](#TOC)**
@@ -360,12 +294,12 @@ you find any mistakes or typos.
     false and nil.
 
     ```lua
-    -- bad
+    -- incorrect
     if name ~= nil then
       -- ...stuff...
     end
 
-    -- good
+    -- correct
     if name then
       -- ...stuff...
     end
@@ -375,64 +309,20 @@ you find any mistakes or typos.
     Prioritize truthy conditions when writing multiple conditions.
 
     ```lua
-    --bad
+    -- incorrect
     if not thing then
       -- ...stuff...
     else
       -- ...stuff...
     end
 
-    --good
+    -- correct
     if thing then
       -- ...stuff...
     else
       -- ...stuff...
     end
     ```
-
-  - Prefer defaults to `else` statements where it makes sense. This results in
-    less complex and safer code at the expense of variable reassignment, so
-    situations may differ.
-
-    ```lua
-    --bad
-    local function full_name(first, last)
-      local name
-
-      if first and last then
-        name = first .. ' ' .. last
-      else
-        name = 'John Smith'
-      end
-
-      return name
-    end
-
-    --good
-    local function full_name(first, last)
-      local name = 'John Smith'
-
-      if first and last then
-        name = first .. ' ' .. last
-      end
-
-      return name
-    end
-    ```
-
-  - Short ternaries are okay.
-
-    ```lua
-    local function default_name(name)
-      -- return the default 'Waldo' if name is nil
-      return name or 'Waldo'
-    end
-
-    local function brew_coffee(machine)
-      return machine and machine.is_loaded and 'coffee brewing' or 'fill your water'
-    end
-    ```
-
 
     **[[⬆]](#TOC)**
 
@@ -443,18 +333,11 @@ you find any mistakes or typos.
     Indent lines if they overflow past the limit.
 
     ```lua
-    -- good
-    if test then return false end
-
-    -- good
-    if test then
-      return false
-    end
-
-    -- bad
+   
+    -- incorrect
     if test < 1 and do_complicated_function(test) == false or seven == 8 and nine == 10 then do_other_complicated_function()end
 
-    -- good
+    -- correct
     if test < 1 and do_complicated_function(test) == false or
         seven == 8 and nine == 10 then
 
@@ -471,71 +354,51 @@ you find any mistakes or typos.
   - Use soft tabs set to 2 spaces. Tab characters and 4-space tabs result in public flogging.
 
     ```lua
-    -- bad
+    -- incorrect
     function() 
     ∙∙∙∙local name
     end
 
-    -- bad
-    function() 
-    ∙local name
-    end
-
-    -- good
+    -- correct
     function() 
     ∙∙local name
     end
     ```
 
-  - Place 1 space before opening and closing braces. Place no spaces around parens.
+  - Place 1 space before opening braces. Do not place spaces inside the braces. If there are more than 1 argument, put the arguments in separated lines.
+
 
     ```lua
-    -- bad
-    local test = {one=1}
-
-    -- good
+    -- incorrect
     local test = { one = 1 }
 
-    -- bad
+    
+    -- correct
+    local test = {one=1}
+
+    -- incorrect
     dog.set('attr',{
       age = '1 year',
       breed = 'Bernese Mountain Dog'
     })
 
-    -- good
+    -- correct
     dog.set('attr', {
       age = '1 year',
       breed = 'Bernese Mountain Dog'
     })
     ```
 
-  - Place an empty newline at the end of the file.
-
-    ```lua
-    -- bad
-    (function(global) 
-      -- ...stuff...
-    end)(self)
-    ```
-
-    ```lua
-    -- good
-    (function(global) 
-      -- ...stuff...
-    end)(self)
-
-    ```
-
   - Surround operators with spaces.
 
     ```lua
-    -- bad
+    -- incorrect
     local thing=1
     thing = thing-1
     thing = thing*1
     thing = 'string'..'s'
 
-    -- good
+    -- correct
     local thing = 1
     thing = thing - 1
     thing = thing * 1
@@ -545,19 +408,19 @@ you find any mistakes or typos.
   - Use one space after commas.
 
     ```lua
-    --bad
+    -- incorrect
     local thing = {1,2,3}
     thing = {1 , 2 , 3}
     thing = {1 ,2 ,3}
 
-    --good
+    -- correct
     local thing = {1, 2, 3}
     ```
 
   - Add a line break after multiline blocks.
 
     ```lua
-    --bad
+    -- incorrect
     if thing then
       -- ...stuff...
     end
@@ -566,7 +429,7 @@ you find any mistakes or typos.
     end
     local wat = 7
 
-    --good
+    -- correct
     if thing then
       -- ...stuff...
     end
@@ -584,28 +447,22 @@ you find any mistakes or typos.
 
 ## <a name='commas'>Commas</a>
 
-  - Leading commas aren't okay. An ending comma on the last item is okay but discouraged.
+  - An ending comma on the last item is not recommended.
 
     ```lua
-    -- bad
-    local thing = {
-      once = 1
-    , upon = 2
-    , aTime = 3
-    }
-
-    -- good
-    local thing = {
-      once = 1,
-      upon = 2,
-      aTime = 3
-    }
-
-    -- okay
+    
+    -- incorrect
     local thing = {
       once = 1,
       upon = 2,
       aTime = 3,
+    }
+
+    -- correct
+    local thing = {
+      once = 1,
+      upon = 2,
+      aTime = 3
     }
     ```
 
@@ -617,11 +474,11 @@ you find any mistakes or typos.
   - **Nope.** Separate statements onto multiple lines.
 
     ```lua
-    -- bad
+    -- incorrect
     local whatever = 'sure';
     a = 1; b = 2
 
-    -- good
+    -- correct
     local whatever = 'sure'
     a = 1
     b = 2
@@ -637,10 +494,10 @@ you find any mistakes or typos.
   - Use `tostring` for strings if you need to cast without string concatenation.
 
     ```lua
-    -- bad
+    -- incorrect
     local totalScore = reviewScore .. ''
 
-    -- good
+    -- correct
     local totalScore = tostring(reviewScore)
     ```
 
@@ -649,10 +506,10 @@ you find any mistakes or typos.
     ```lua
     local inputValue = '4'
 
-    -- bad
+    -- incorrect
     local val = inputValue * 1
 
-    -- good
+    -- correct
     local val = tonumber(inputValue)
     ```
 
@@ -665,12 +522,12 @@ you find any mistakes or typos.
     away with single-letter names when they are variables in loops.
 
     ```lua
-    -- bad
+    -- incorrect
     local function q() 
       -- ...stuff...
     end
 
-    -- good
+    -- correct
     local function query() 
       -- ..stuff..
     end
@@ -679,7 +536,7 @@ you find any mistakes or typos.
   - Use underscores for ignored variables in loops.
 
     ```lua
-    --good
+    -- correct
     for _, name in pairs(names) do
       -- ...stuff...
     end
@@ -689,7 +546,7 @@ you find any mistakes or typos.
     verbosity if unsure about naming.
 
     ```lua
-    -- bad
+    -- incorrect
     local OBJEcttsssss = {}
     local thisIsMyObject = {}
     local this-is-my-object = {}
@@ -698,7 +555,7 @@ you find any mistakes or typos.
       -- ...stuff...
     end
 
-    -- good
+    -- correct
     local this_is_my_object = {}
 
     local function do_that_thing()
@@ -709,10 +566,10 @@ you find any mistakes or typos.
   - Use PascalCase for factories.
 
     ```lua
-    -- bad
+    -- incorrect
     local player = require('player')
 
-    -- good
+    -- correct
     local Player = require('player')
     local me = Player({ name = 'Jack' })
     ```
@@ -722,113 +579,15 @@ you find any mistakes or typos.
   - Use `is` or `has` for boolean-returning functions that are part of tables.
 
     ```lua
-    --bad
+    -- incorrect
     local function evil(alignment)
       return alignment < 100
     end
 
-    --good
+    -- correct
     local function is_evil(alignment)
       return alignment < 100
     end
-    ```
-
-## <a name='modules'>Modules</a>
-
-  - The module should return a table or function.
-  - The module should not use the global namespace for anything ever. The
-    module should be a closure.
-  - The file should be named like the module.
-
-    ```lua
-    -- thing.lua
-    local thing = { }
-
-    local meta = {
-      __call = function(self, key, vars)
-        print key
-      end
-    }
-
-
-    return setmetatable(thing, meta)
-    ```
-
-  - Note that modules are [loaded as singletons](http://lua-users.org/wiki/TheEssenceOfLoadingCode)
-    and therefore should usually be factories (a function returning a new instance of a table)
-    unless static (like utility libraries.)
-
-  **[[⬆]](#TOC)**
-
-## <a name='file-structrure'>File Structure</a>
-
-  - Files should be named in all lowercase.
-  - Lua files should be in a top-level `src` folder. The main library file should 
-    be called `modulename.lua`.
-  - Rockspecs, license, readme, etc should be in the top level.
-  - Tests should be in a top-level spec folder.
-  - Executables should be in a top-level bin folder.
-  - Example:
-
-    ```
-    ./my_module
-      bin/
-        script.sh
-
-      spec/
-        my_module_spec.lua
-        some_file.lua
-
-      src/
-        my_module.lua
-        some_file.lua
-
-      README.md
-      LICENSE.md
-    ```
-
-## <a name='testing'>Testing</a>
-
-  - Use [busted](http://olivinelabs.com/busted) and write lots of tests in a /spec 
-    folder. Separate tests by module.
-  - Use descriptive `describe` and `it` blocks so it's obvious to see what
-    precisely is failing.
-  - Test interfaces. Don't test private methods. If you need to test something
-    that is private, it probably shouldn't be private in the first place.
-  - Example:
-
-    ```
-    ./my_module
-      bin/
-        script.sh
-
-      spec/
-        my_module_spec.lua
-
-        util/
-          formatters_spec.lua
-
-      src/
-        my_module.lua
-
-        util/
-          formatters.lua
-
-      README.md
-      LICENSE.md
-    ```
+    ``` 
 
     **[[⬆]](#TOC)**
-
-## <a name='contributors'>Contributors</a>
-
-  - [View contributors](https://github.com/Olivine-Labs/lua-style-guide/graphs/contributors)
-
-    **[[⬆]](#TOC)**
-
-## <a name='license'>License</a>
-
-  - Released under CC0 (Public Domain).
-    Information can be found at [http://creativecommons.org/publicdomain/zero/1.0/](http://creativecommons.org/publicdomain/zero/1.0/).
-
-**[[⬆]](#TOC)**
