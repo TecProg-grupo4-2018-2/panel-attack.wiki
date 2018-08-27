@@ -15,8 +15,6 @@
   1. [Semicolons](#semicolons)
   1. [Type Casting & Coercion](#type-coercion)
   1. [Naming Conventions](#naming-conventions)
-  1. [Accessors](#accessors)
-  1. [Constructors](#constructors)
 
 ## <a name='types'>Types</a>
 
@@ -573,8 +571,6 @@
     local Player = require('player')
     local me = Player({ name = 'Jack' })
     ```
-
-    **[[⬆]](#TOC)**
 
   - Use `is` or `has` for boolean-returning functions that are part of tables.
 
