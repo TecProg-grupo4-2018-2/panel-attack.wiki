@@ -1,0 +1,15 @@
+File: class.lua<br></br>
+local: 
+* c
+* mt
+* obj
+
+File: consts.lua
+global:
+* default_width = 816
+* default_height = 612
+* mouse_pointer_timeout = 1.5
+* rating_spread_modifier = 400
+
+
+
