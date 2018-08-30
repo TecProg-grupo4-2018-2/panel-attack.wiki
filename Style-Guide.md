@@ -1,5 +1,11 @@
 # Lua Style Guide
 
+## Version control
+
+|Date|Version|Update|Authors|
+|:--:|:----:|:-------:|:---:|
+|27/08/2018|0.1|Lua Style Guide|Sara Silva, Rômulo Souza|
+
 ## <a name='TOC'>Table of Contents</a>
 
   1. [Types](#types)
