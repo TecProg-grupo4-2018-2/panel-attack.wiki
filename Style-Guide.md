@@ -356,17 +356,17 @@
 
 ## <a name='whitespace'>Whitespace</a>
 
-  - Use soft tabs set to 2 spaces. Tab characters and 4-space tabs result in public flogging.
+  - Use soft tabs set to 4 spaces. 
 
     ```lua
     -- incorrect
     function() 
-    ∙∙∙∙local name
+    ∙∙local name
     end
 
     -- correct
     function() 
-    ∙∙local name
+    ∙∙∙∙local name
     end
     ```
 
