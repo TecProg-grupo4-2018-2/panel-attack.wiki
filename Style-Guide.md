@@ -23,7 +23,7 @@
   1. [Naming Conventions](#naming-conventions)
   1. [Comments](#comments)
 
-## <a name='types'>Types</a>
+## Types
 
   - **Primitives**: When you access a primitive type you work directly on its value
 
@@ -61,7 +61,7 @@
 
     **[[⬆]](#TOC)**
 
-## <a name='tables'>Tables</a>
+## Tables
 
   - Use the constructor syntax for table property creation where possible.
 
@@ -103,21 +103,21 @@
     -- incorrect
     local me = {
         fullname = function(this)
-          return this.first_name + ' ' + this.last_name
+            return this.first_name + ' ' + this.last_name
         end
     }
 
     -- correct
     local me = {
         fullname = function(self)
-          return self.first_name + ' ' + self.last_name
+            return self.first_name + ' ' + self.last_name
         end
     }
     ```
 
     **[[⬆]](#TOC)**
 
-## <a name='strings'>Strings</a>
+## Strings
 
   - Use single quotes `''` for strings.
 
@@ -156,7 +156,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='functions'>Functions</a>
+## Functions
   - Prefer lots of small functions to large, complex functions.
 
   - Prefer function syntax over variable syntax. This helps differentiate
@@ -191,7 +191,7 @@
   **[[⬆]](#TOC)**
 
 
-## <a name='properties'>Properties</a>
+## Properties
 
   - Use dot notation when accessing known properties.
 
@@ -218,7 +218,7 @@
     }
 
     local function getProp(prop) 
-      return luke[prop]
+      r  eturn luke[prop]
     end
 
     local isJedi = getProp('jedi')
@@ -227,7 +227,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='variables'>Variables</a>
+## Variables
 
   - Always use `local` to declare variables. Not doing so will result in
     global variables to avoid polluting the global namespace.
@@ -283,7 +283,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='conditionals'>Conditional Expressions & Equality</a>
+## Conditional Expressions & Equality
 
   - False and nil are *falsy* in conditional expressions. All else is true.
 
@@ -332,7 +332,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='blocks'>Blocks</a>
+## Blocks
 
   - Single line blocks are okay for *small* statements. Try to keep lines to 80 characters.
     Indent lines if they overflow past the limit.
@@ -354,7 +354,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='whitespace'>Whitespace</a>
+## Whitespace
 
   - Use soft tabs set to 4 spaces. 
 
@@ -450,31 +450,30 @@
 
     **[[⬆]](#TOC)**
 
-## <a name='commas'>Commas</a>
-
+## Commas
   - An ending comma on the last item is not recommended.
 
     ```lua
     
     -- incorrect
     local thing = {
-      once = 1,
-      upon = 2,
-      aTime = 3,
+        once = 1,
+        upon = 2,
+        aTime = 3,
     }
 
     -- correct
     local thing = {
-      once = 1,
-      upon = 2,
-      aTime = 3
+        once = 1,
+        upon = 2,
+        aTime = 3
     }
     ```
 
     **[[⬆]](#TOC)**
 
 
-## <a name='semicolons'>Semicolons</a>
+## Semicolons
 
   - **Nope.** Separate statements onto multiple lines.
 
@@ -492,7 +491,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='type-coercion'>Type Casting & Coercion</a>
+## Type Casting & Coercion
 
   - Perform type coercion at the beginning of the statement. Use the built-in functions. (`tostring`, `tonumber`, etc.)
 
@@ -521,7 +520,7 @@
     **[[⬆]](#TOC)**
 
 
-## <a name='naming-conventions'>Naming Conventions</a>
+## Naming Conventions
 
   - Avoid single letter names. Be descriptive with your naming. You can get
     away with single-letter names when they are variables in loops.
@@ -584,12 +583,12 @@
     ```lua
     -- incorrect
     local function evil(alignment)
-      return alignment < 100
+        return alignment < 100
     end
 
     -- correct
     local function is_evil(alignment)
-      return alignment < 100
+        return alignment < 100
     end
     ``` 
 
