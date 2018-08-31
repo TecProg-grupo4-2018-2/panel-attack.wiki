@@ -73,8 +73,8 @@
 
     -- correct
     local player = {
-      name = 'Jack',
-      class = 'Rogue'
+        name = 'Jack',
+        class = 'Rogue'
     }
     ```
 
@@ -83,9 +83,9 @@
     ```lua
     -- incorrect
     local player = {
-      attack = function() 
+        attack = function() 
       -- ...stuff...
-      end
+        end
     }
 
     -- correct
@@ -93,7 +93,7 @@
     end
 
     local player = {
-      attack = attack
+        attack = attack
     }
     ```
 
@@ -102,16 +102,16 @@
     ```lua
     -- incorrect
     local me = {
-      fullname = function(this)
-        return this.first_name + ' ' + this.last_name
-      end
+        fullname = function(this)
+          return this.first_name + ' ' + this.last_name
+        end
     }
 
     -- correct
     local me = {
-      fullname = function(self)
-        return self.first_name + ' ' + self.last_name
-      end
+        fullname = function(self)
+          return self.first_name + ' ' + self.last_name
+        end
     }
     ```
 
@@ -138,19 +138,19 @@
 
     -- incorrect
     local errorMessage = [[This is a super long error that
-      was thrown because of Batman.
-      When you stop to think about
-      how Batman had anything to do
-      with this, you would get nowhere
-      fast.]]
+        was thrown because of Batman.
+        When you stop to think about
+        how Batman had anything to do
+        with this, you would get nowhere
+        fast.]]
 
     -- correct
     local errorMessage = 'This is a super long error that ' ..
-      'was thrown because of Batman. ' ..
-      'When you stop to think about ' ..
-      'how Batman had anything to do ' ..
-      'with this, you would get nowhere ' ..
-      'fast.'
+        'was thrown because of Batman. ' ..
+        'When you stop to think about ' ..
+        'how Batman had anything to do ' ..
+        'with this, you would get nowhere ' ..
+        'fast.'
     ```
 
     **[[⬆]](#TOC)**
@@ -197,8 +197,8 @@
 
     ```lua
     local luke = {
-      jedi = true,
-      age = 28
+        jedi = true,
+        age = 28
     }
 
     -- incorrect
@@ -213,8 +213,8 @@
 
     ```lua
     local luke = {
-      jedi = true,
-      age = 28
+        jedi = true,
+        age = 28
     }
 
     local function getProp(prop) 
@@ -247,35 +247,35 @@
     
     -- incorrect
     local function bad()
-      local name = getName()
+        local name = getName()
 
-      test()
-      print('doing stuff..')
+        test()
+        print('doing stuff..')
 
       //..other stuff..
 
-      if name == 'test' then
-        return false
-      end
+        if name == 'test' then
+            return false
+        end
 
-      return name
+        return name
     end
 
     -- correct
     local function good()
 
-      test()
-      print('doing stuff..')
+        test()
+        print('doing stuff..')
 
       //..other stuff..
 
-      local name = getName()
+        local name = getName()
 
-      if name == 'test' then
-        return false
-      end
+        if name == 'test' then
+            return false
+        end
 
-      return name
+        return name
     end
 
     ```
@@ -346,8 +346,8 @@
     if test < 1 and do_complicated_function(test) == false or
         seven == 8 and nine == 10 then
 
-      do_other_complicated_function() 
-      return false 
+        do_other_complicated_function() 
+        return false 
     end
     ```
 
@@ -383,14 +383,14 @@
 
     -- incorrect
     dog.set('attr',{
-      age = '1 year',
-      breed = 'Bernese Mountain Dog'
+        age = '1 year',
+        breed = 'Bernese Mountain Dog'
     })
 
     -- correct
     dog.set('attr', {
-      age = '1 year',
-      breed = 'Bernese Mountain Dog'
+        age = '1 year',
+        breed = 'Bernese Mountain Dog'
     })
     ```
 
