@@ -18,4 +18,4 @@ global:
 
 ## dkjson.lua - Variables and Methods
 
-[dkjson.lua](dkjson-variables.md)
+[dkjson.lua](dkjson-variables)
