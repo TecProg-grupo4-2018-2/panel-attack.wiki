@@ -9,7 +9,7 @@
 | Global Dependencies | Variavel | tonumber | | |
 | Global Dependencies | Variavel | getmetatable | | |
 | Global Dependencies | Variavel | setmetatable | | |
-| Global Dependencies | Variavel | rawset | | |
+| Global Dependencies | Variavel | rawset | - | Variável não utilizada |
 | Global Dependencies | Variavel | error | | |
 | Global Dependencies | Variavel | require | | |
 | Global Dependencies | Variavel | pcall | | |
@@ -17,7 +17,6 @@
 | Global Dependencies | Variavel | pcall | | |
 | Global Dependencies | Variavel | floor | | |
 | Global Dependencies | Variavel | huge | | |
-| Global Dependencies | Variavel | math.huge | | |
 | Global Dependencies | Variavel | strrep | | |
 | Global Dependencies | Variavel | gsub | | |
 | Global Dependencies | Variavel | strsub | | |
@@ -32,15 +31,15 @@
 | function isarray() | Variavel | max | | |
 | function isarray() | Variavel | n | | |
 | function isarray() | Variavel | arraylen | | |
-| Global Dependencies | Variavel | escapecodes | | |
+| Global Dependencies | Variavel | escapecodes | | Regex para conversão |
 | function escapeutf8() | Variavel | value | | |
-| function escapeutf8() | Variavel | a | | |
-| function escapeutf8() | Variavel | b | | |
-| function escapeutf8() | Variavel | c | | |
-| function escapeutf8() | Variavel | d | | |
+| function escapeutf8() | Variavel | a | | Manipula string bytes UTF8 |
+| function escapeutf8() | Variavel | b | | Manipula string bytes UTF8 |
+| function escapeutf8() | Variavel | c | | Manipula string bytes UTF8 |
+| function escapeutf8() | Variavel | d | | Manipula string bytes UTF8 |
 | function escapeutf8() | Variavel | highsur | | |
 | function escapeutf8() | Variavel | lowsur | | |
-| function addpair() | Variavel | kt | | |
+| function addpair() | Variavel | kt | keytype | |
 | function encode2() | Variavel | valtype | | |
 | function encode2() | Variavel | valmeta | | |
 | function encode2() | Variavel | valtojson | | |
@@ -48,14 +47,14 @@
 | function encode2() | Variavel | ret | | |
 | function encode2() | Variavel | msg | | |
 | function encode2() | Variavel | metatype | | |
-| function encode2() | Variavel | isa | | |
+| function encode2() | Variavel | isa | | formato JSON |
 | function encode2() | Variavel | n | | |
 | function encode2() | Variavel | prev | | |
 | function encode2() | Variavel | order | | |
 | function encode2() | Variavel | used | | |
 | function encode2() | Variavel | k | | |
 | function encode2() | Variavel | v | | |
-| function json.encode() | Variavel | oldbuffer | | |
+| function json.encode() | Variavel | oldbuffer | | estado atual do buffer|
 | function json.encode() | Variavel | buffer | | |
 | function json.encode() | Variavel | ret | | |
 | function json.encode() | Variavel | msg | | |
@@ -72,16 +71,16 @@
 | function scantable() | Variavel | len | | |
 | function scantable() | Variavel | tbl | | |
 | function scantable() | Variavel | n | | |
-| function scantable() | Variavel | pos | | |
-| function scantable() | Variavel | val1 | | |
+| function scantable() | Variavel | pos | | posição do iterador |
+| function scantable() | Variavel | val1 | scan1 | primeiro valor do scanvalue |
 | function scantable() | Variavel | err | | |
-| function scantable() | Variavel | val2 | | |
+| function scantable() | Variavel | val2 | scan2 | segundo valor do scanvalue |
 | function scanvalue() | Variavel | char | | |
-| function scanvalue() | Variavel | pstart | | |
-| function scanvalue() | Variavel | pend | | |
+| function scanvalue() | Variavel | pstart | pos_start | |
+| function scanvalue() | Variavel | pend | | pos_end |
 | function scanvalue() | Variavel | number | | |
 | function scanvalue() | Variavel | name | | |
-| function json.use_lpeg() | Variavel | g | | |
+| function json.use_lpeg() | Variavel | g | lpeg | [lpeg library](http://www.inf.puc-rio.br/~roberto/lpeg/) |
 | function json.use_lpeg() | Variavel | pegmatch | | |
 | function json.use_lpeg() | Variavel | P | | |
 | function json.use_lpeg() | Variavel | S | | |
