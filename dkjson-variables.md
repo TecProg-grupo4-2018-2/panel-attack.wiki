@@ -13,8 +13,6 @@
 | Global Dependencies | Variavel | error | - | - |
 | Global Dependencies | Variavel | require | - | - |
 | Global Dependencies | Variavel | pcall | - | - |
-| Global Dependencies | Variavel | require | - | - |
-| Global Dependencies | Variavel | pcall | - | - |
 | Global Dependencies | Variavel | floor | - | - |
 | Global Dependencies | Variavel | huge | - | - |
 | Global Dependencies | Variavel | strrep | - | - |
