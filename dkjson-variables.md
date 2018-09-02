@@ -1,110 +1,116 @@
 | Escopo | Tipo | Nome | Nome Significativo | Comentario |
 |:------:|:----:|:----:|:------------------:|:----------:|
-| | Variavel | always_try_using_lpeg | | |
-| | Variavel | pairs | | |
-| | Variavel | type | | |
-| | Variavel | tostring | | |
-| | Variavel | tonumber | | |
-| | Variavel | getmetatable | | |
-| | Variavel | setmetatable | | |
-| | Variavel | rawset | | |
-| | Variavel | error | | |
-| | Variavel | require | | |
-| | Variavel | pcall | | |
-| | Variavel | require | | |
-| | Variavel | pcall | | |
-| | Variavel | floor | | |
-| | Variavel | huge | | |
-| | Variavel | math.huge | | |
-| | Variavel | strrep | | |
-| | Variavel | gsub | | |
-| | Variavel | strsub | | |
-| | Variavel | strbyte | | |
-| | Variavel | strchar | | |
-| | Variavel | strfind | | |
-| | Variavel | strlen | | |
-| | Variavel | strformat | | |
-| | Variavel | concat | | |
-| | Variavel | json | | |
-| | Variavel | debmeta | | |
-| | Variavel | max | | |
-| | Variavel | n | | |
-| | Variavel | arraylen | | |
-| | Variavel | escapecodes | | |
-| | Variavel | value | | |
-| | Variavel | a | | |
-| | Variavel | b | | |
-| | Variavel | c | | |
-| | Variavel | d | | |
-| | Variavel | highsur | | |
-| | Variavel | lowsur | | |
-| | Variavel | kt | | |
-| | Variavel | valtype | | |
-| | Variavel | valmeta | | |
-| | Variavel | valtojson | | |
-| | Variavel | state | | |
-| | Variavel | ret | | |
-| | Variavel | msg | | |
-| | Variavel | metatype | | |
-| | Variavel | prev | | |
-| | Variavel | order | | |
-| | Variavel | used | | |
-| | Variavel | k | | |
-| | Variavel | v | | |
-| | Variavel | oldbuffer | | |
-| | Variavel | buffer | | |
-| | Variavel | ret | | |
-| | Variavel | msg | | |
-| | Variavel | line | | |
-| | Variavel | pos | | |
-| | Variavel | linepos | | |
-| | Variavel | escapechars | | |
-| | Variavel | lastpos | | |
-| | Variavel | buffer | | |
-| | Variavel | n | | |
-| | Variavel | nextpos | | |
-| | Variavel | escchar | | |
-| | Variavel | len | | |
-| | Variavel | tbl | | |
-| | Variavel | n | | |
-| | Variavel | pos | | |
-| | Variavel | char | | |
-| | Variavel | char | | |
-| | Variavel | pstart | | |
-| | Variavel | pend | | |
-| | Variavel | number | | |
-| | Variavel | name | | |
-| | Variavel | g | | |
-| | Variavel | pegmatch | | |
-| | Variavel | P | | |
-| | Variavel | S | | |
-| | Variavel | R | | |
-| | Variavel | V | | |
-| | Variavel | SpecialChars | | |
-| | Variavel | QuoteStr | | |
-| | Variavel | Space | | |
-| | Variavel | PlainChar | | |
-| | Variavel | EscapeSequence | | |
-| | Variavel | HexDigit | | |
-| | Variavel | U16Sequence | | |
-| | Variavel | UnicodeEscape | | |
-| | Variavel | Char | | |
-| | Variavel | String | | |
-| | Variavel | Integer | | |
-| | Variavel | Fractal | | |
-| | Variavel | Exponent | | |
-| | Variavel | Number | | |
-| | Variavel | Constant | | |
-| | Variavel | SimpleValue | | |
-| | Variavel | t | | |
-| | Variavel | nt | | |
-| | Variavel | t | | |
-| | Variavel | Array | | |
-| | Variavel | Object | | |
-| | Variavel | Value | | |
-| | Variavel | ExpectedValue | | |
-| | Variavel | Pair | | |
-| | Variavel | DecodeValue | | |
-| | Variavel | state | | |
-| | Variavel | obj | | |
-| | Variavel | retpos | | |
+| Global Dependencies | Variavel | always_try_using_lpeg | - | LPeg Suppor |
+| Global Dependencies | Variavel | pairs | | |
+| Global Dependencies | Variavel | type | | |
+| Global Dependencies | Variavel | tostring | | |
+| Global Dependencies | Variavel | tonumber | | |
+| Global Dependencies | Variavel | getmetatable | | |
+| Global Dependencies | Variavel | setmetatable | | |
+| Global Dependencies | Variavel | rawset | | |
+| Global Dependencies | Variavel | error | | |
+| Global Dependencies | Variavel | require | | |
+| Global Dependencies | Variavel | pcall | | |
+| Global Dependencies | Variavel | require | | |
+| Global Dependencies | Variavel | pcall | | |
+| Global Dependencies | Variavel | floor | | |
+| Global Dependencies | Variavel | huge | | |
+| Global Dependencies | Variavel | math.huge | | |
+| Global Dependencies | Variavel | strrep | | |
+| Global Dependencies | Variavel | gsub | | |
+| Global Dependencies | Variavel | strsub | | |
+| Global Dependencies | Variavel | strbyte | | |
+| Global Dependencies | Variavel | strchar | | |
+| Global Dependencies | Variavel | strfind | | |
+| Global Dependencies | Variavel | strlen | | |
+| Global Dependencies | Variavel | strformat | | |
+| Global Dependencies | Variavel | concat | | |
+| Global Dependencies | Variavel | json | | |
+| function pcall() | Variavel | debmeta | | |
+| function isarray() | Variavel | max | | |
+| function isarray() | Variavel | n | | |
+| function isarray() | Variavel | arraylen | | |
+| Global Dependencies | Variavel | escapecodes | | |
+| function escapeutf8() | Variavel | value | | |
+| function escapeutf8() | Variavel | a | | |
+| function escapeutf8() | Variavel | b | | |
+| function escapeutf8() | Variavel | c | | |
+| function escapeutf8() | Variavel | d | | |
+| function escapeutf8() | Variavel | highsur | | |
+| function escapeutf8() | Variavel | lowsur | | |
+| function addpair() | Variavel | kt | | |
+| function encode2() | Variavel | valtype | | |
+| function encode2() | Variavel | valmeta | | |
+| function encode2() | Variavel | valtojson | | |
+| function encode2() | Variavel | state | | |
+| function encode2() | Variavel | ret | | |
+| function encode2() | Variavel | msg | | |
+| function encode2() | Variavel | metatype | | |
+| function encode2() | Variavel | isa | | |
+| function encode2() | Variavel | n | | |
+| function encode2() | Variavel | prev | | |
+| function encode2() | Variavel | order | | |
+| function encode2() | Variavel | used | | |
+| function encode2() | Variavel | k | | |
+| function encode2() | Variavel | v | | |
+| function json.encode() | Variavel | oldbuffer | | |
+| function json.encode() | Variavel | buffer | | |
+| function json.encode() | Variavel | ret | | |
+| function json.encode() | Variavel | msg | | |
+| function loc()| Variavel | line | | |
+| function loc()| Variavel | pos | | |
+| function loc()| Variavel | linepos | | |
+| Global Dependencies | Variavel | escapechars | | |
+| function scanstring() | Variavel | lastpos | | |
+| function scanstring() | Variavel | buffer | | |
+| function scanstring() | Variavel | n | | |
+| function scanstring() | Variavel | nextpos | | |
+| function scanstring() | Variavel | escchar | | |
+| function scanstring() | Variavel | value | | |
+| function scantable() | Variavel | len | | |
+| function scantable() | Variavel | tbl | | |
+| function scantable() | Variavel | n | | |
+| function scantable() | Variavel | pos | | |
+| function scantable() | Variavel | val1 | | |
+| function scantable() | Variavel | err | | |
+| function scantable() | Variavel | val2 | | |
+| function scanvalue() | Variavel | char | | |
+| function scanvalue() | Variavel | pstart | | |
+| function scanvalue() | Variavel | pend | | |
+| function scanvalue() | Variavel | number | | |
+| function scanvalue() | Variavel | name | | |
+| function json.use_lpeg() | Variavel | g | | |
+| function json.use_lpeg() | Variavel | pegmatch | | |
+| function json.use_lpeg() | Variavel | P | | |
+| function json.use_lpeg() | Variavel | S | | |
+| function json.use_lpeg() | Variavel | R | | |
+| function json.use_lpeg() | Variavel | V | | |
+| function json.use_lpeg() | Variavel | SpecialChars | | |
+| function json.use_lpeg() | Variavel | QuoteStr | | |
+| function json.use_lpeg() | Variavel | Space | | |
+| function json.use_lpeg() | Variavel | PlainChar | | |
+| function json.use_lpeg() | Variavel | EscapeSequence | | |
+| function json.use_lpeg() | Variavel | HexDigit | | |
+| function UTF16Surrogate() | Variavel | U16Sequence | | |
+| function UTF16Surrogate() | Variavel | UnicodeEscape | | |
+| function UTF16Surrogate() | Variavel | Char | | |
+| function UTF16Surrogate() | Variavel | String | | |
+| function UTF16Surrogate() | Variavel | Integer | | |
+| function UTF16Surrogate() | Variavel | Fractal | | |
+| function UTF16Surrogate() | Variavel | Exponent | | |
+| function UTF16Surrogate() | Variavel | Number | | |
+| function UTF16Surrogate() | Variavel | Constant | | |
+| function UTF16Surrogate() | Variavel | SimpleValue | | |
+| function UTF16Surrogate() | Variavel | ArrayContent | | |
+| function UTF16Surrogate() | Variavel | ObjectContent | | |
+| function UTF16Surrogate() | Variavel | t | | |
+| function UTF16Surrogate() | Variavel | nt | | |
+| Global Dependencies | Variavel | Array | | |
+| Global Dependencies | Variavel | Object | | |
+| Global Dependencies | Variavel | Value | | |
+| Global Dependencies | Variavel | ExpectedValue | | |
+| Global Dependencies | Variavel | Pair | | |
+| Global Dependencies | Variavel | DecodeValue | | |
+| function json.decode() | Variavel | state | | |
+| function json.decode() | Variavel | obj | | |
+| function json.decode() | Variavel | retpos | | |
