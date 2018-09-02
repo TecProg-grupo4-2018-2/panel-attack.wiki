@@ -12,4 +12,6 @@ global:
 * rating_spread_modifier = 400
 
 
+## csprng.lua - Variables and Methods
 
+[cspring.lua](csprng-variables.md)
