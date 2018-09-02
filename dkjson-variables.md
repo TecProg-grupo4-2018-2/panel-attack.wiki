@@ -1,4 +1,6 @@
-| Escopo | Tipo | Nome | Nome Significativo | Comentario |
+## Lista de variáveis 
+
+| Escopo | Tipo | Nome | Nome Significativo | Comentário |
 |:------:|:----:|:----:|:------------------:|:----------:|
 | Global Dependencies | Variavel | always_try_using_lpeg | - | LPeg Suppor |
 | Global Dependencies | Variavel | pairs | | |
@@ -114,3 +116,37 @@
 | function json.decode() | Variavel | state | | |
 | function json.decode() | Variavel | obj | | |
 | function json.decode() | Variavel | retpos | | |
+
+## Métodos 
+
+| Métodos |
+|:-------:|
+| noglobals |
+| __tojson |
+| isarray |
+| escapeutf8 |
+| fsub |
+| quotestring |
+| addnewline2 |
+| function json.addnewline |
+| addpair |
+| encode2 |
+| function json.encode |
+| loc |
+| unterminated |
+| scanwhite |
+| unichar |
+| scanstring |
+| scantable |
+| scanvalue |
+| function json.decode |
+| function json.use_lpeg |
+| quotestring |
+| ErrorCall |
+| Err |
+| UTF16Surrogate |
+| UTF16BMP |
+| parsearray |
+| parseobject |
+| function json.decode |
+| json.use_lpeg |
