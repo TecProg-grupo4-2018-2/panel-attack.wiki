@@ -1,3 +1,8 @@
+|Date|Version|Update|Author|
+|:--:|:----:|:-------:|:---:|
+|02/08/2018|0.1|Create Document|Gabriel Ziegler|
+|02/08/2018|0.2|Add luacheck output|Gabriel Ziegler|
+
 ## Code Static Analysis
 
 * Tool used: [luacheck](https://github.com/mpeterv/luacheck)
