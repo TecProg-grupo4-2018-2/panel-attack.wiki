@@ -14,4 +14,4 @@ global:
 
 ## csprng.lua - Variables and Methods
 
-[cspring.lua](csprng-variables.md)
+[cspring.lua](csprng-variables)

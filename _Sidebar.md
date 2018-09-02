@@ -4,5 +4,5 @@
   * [Commits](Commits)
 
 * **Variable List**
-  * [All files](Variable-List.md)
+  * [All files](Variable-List)
 
