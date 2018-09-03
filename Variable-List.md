@@ -9,3 +9,7 @@
 ## globals.lua - Variables and Methods
 
 [globals.lua](globals-variables)
+
+## server.lua - Variables and Methods
+
+[server.lua](server-variables)
