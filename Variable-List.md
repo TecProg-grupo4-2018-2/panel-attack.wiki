@@ -28,7 +28,7 @@
 
 ## mainloop.lua - variables and Methods
 
-[main.loop](mainloop-variables)
+[mainloop.lua](mainloop-variables)
 
 ## input.lua - variables and Methods
 
