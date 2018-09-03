@@ -13,3 +13,7 @@
 ## server.lua - Variables
 
 [server.lua](server-variables)
+
+## sound.lua - variables
+
+[sound.lua](sound-variables)
