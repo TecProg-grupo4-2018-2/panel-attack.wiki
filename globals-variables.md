@@ -3,8 +3,8 @@
 | Escopo | Tipo | Nome | Nome Significativo | Comentário |
 |:------:|:----:|:----:|:------------------:|:----------:|
 | Global Dependencies | Variavel | K | keyboard |  |
-| Global Dependencies | Variavel | K.raise1 | keyboard.raiseFaster1 |  |
-| Global Dependencies | Variavel | K.raise2 | keyboard.raiseFaster2 |  |
+| Global Dependencies | Variavel | K.raise1 | keyboard.raise_faster1 |  |
+| Global Dependencies | Variavel | K.raise2 | keyboard.raise_faster2 |  |
 | Global Dependencies | Variavel | key_names |  |  |
 | Global Dependencies | Variavel | keys |  |  |
 | Global Dependencies | Variavel | this_frame_keys |  |  |
