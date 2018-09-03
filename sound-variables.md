@@ -42,7 +42,7 @@
 | function sound_init()                 | Variavel  | name                                  |                                       |                     |
 | function sound_init()                 | Variavel  | k                                     | characterMusic                        | line 227            |
 
-| Métodos                    |
+| MÉTODOS                    |
 |:--------------------------:|
 | set_volume                 |
 | find_sound                 |
