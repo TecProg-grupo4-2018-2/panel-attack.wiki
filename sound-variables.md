@@ -1,4 +1,4 @@
-| ESCOPO                                | TIPO      | NOME                                  | NOME SIGNIFICATIVO                    | COMENTÁRIO          |
+| Escopo                                | Tipo      | Nome                                  | Nome Significativo                    | Comentário          |
 |:-------------------------------------:|:---------:|---------------------------------------|---------------------------------------|:-------------------:|
 | Global Dependencies                   | Constante | supported_sound_formats               | SUPPORTED_SOUND_FORMAT                |                     |
 | function set_volume()                 | Variavel  | v                                     | volume                                |                     |
@@ -42,7 +42,7 @@
 | function sound_init()                 | Variavel  | name                                  |                                       |                     |
 | function sound_init()                 | Variavel  | k                                     | characterMusic                        | line 227            |
 
-| MÉTODOS                    |
+| Métodos                    |
 |:--------------------------:|
 | set_volume                 |
 | find_sound                 |
