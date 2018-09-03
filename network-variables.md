@@ -28,3 +28,4 @@
 | function make_local_gpanels() | Variável | replay | - | - |
 | function Stack.send_controls() | Variável | k | - | Não há entendimento sobre o uso dessa variável |
 | function Stack.send_controls() | Variável | to_send | - | Variável aparentemente usada para manipular os frames |
+| global | Constante | 256 | BITS_256 | Constante que representa a quantidade 256 de bits. |
