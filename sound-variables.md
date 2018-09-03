@@ -41,3 +41,15 @@
 | function sound_init()                 | Variavel  | i                                     | character                             |                     |
 | function sound_init()                 | Variavel  | name                                  |                                       |                     |
 | function sound_init()                 | Variavel  | k                                     | characterMusic                        | line 227            |
+
+| Métodos                    |
+|:--------------------------:|
+| set_volume                 |
+| find_sound                 |
+| find_generic_SFX           |
+| find_character_SFX         |
+| find_music                 |
+| check_supported_extensions |
+| assert_requirements_met    |
+| stop_character_sounds      |
+| sound_init                 |
