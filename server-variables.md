@@ -97,3 +97,49 @@
 | Global Dependencies | Variavel | recvt | receive_time |  |
 | Global Dependencies | Variavel | ready |  |  |
 | Global Dependencies | Variavel | now |  |  |
+
+
+## Métodos
+
+| Métodos |
+|:-------:|
+| lobby_state |
+| propose_game |
+| clear_proposals |
+| crete_room |
+| start_match |
+| Room.character_select |
+| Room.state |
+| Room.is_spectatable |
+| Room.add_spectator |
+| Room.add_spectator_names |
+| Room.close |
+| room_number_to_room |
+| Playerbase.updade |
+| Playerbase.delete_player |
+| generate_new_user_id |
+| Leaderboard.update |
+| Leaderboard.get_report |
+| Connection.menu_state |
+| Connection.send |
+| Connection.login |
+| deny_login |
+| unban |
+| is_banned |
+| Connection.opponent_disconnected |
+| Connection.setup_game |
+| Connection.close |
+| Connection.H |
+| Connection.I |
+| Room.send_to_spectators |
+| Room.send |
+| Room.resolve_game_outcome |
+| Room.rating_adjustment_approved |
+| adjust_ratings |
+| Connection.F |
+| Connection.P |
+| Connection.Q |
+| Connection.J |
+| Connection.data_received |
+| Connection.read |
+| broadcast_lobby |
