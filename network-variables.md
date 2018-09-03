@@ -31,21 +31,21 @@
 
 ## Métodos
 
-| Métodos |
-|:------:|
-| flush_socket |
-| close_socket |
-| get_message |
-| net_send |
-| json_send |
-| undo_stonermode |
-| network_init |
-| connection_is_ready |
-| do_messages |
-| request_game |
-| request_spectate |
-| ask_for_panels |
-| ask_for_gpanels |
-| make_local_panels |
-| make_local_gpanels |
-| Stack.send_controls |
+| Nome | Nome Significativo | Comentario  |
+|:----:|:------------------:|:-----------:|
+| flush_socket | - | Aparentemente, carrega a conexão |
+| close_socket | - | Encerrra a conexão |
+| get_message | - | - |
+| net_send | send_net | Faz envios pela rede |
+| json_send | send_json | Envia um json através do método send_net |
+| undo_stonermode | - | - |
+| network_init | init_network | Inicia a conexão |
+| connection_is_ready | check_connection | Verifica se a conexão está pronta |
+| do_messages | - | - |
+| request_game | - | - |
+| request_spectate | - | -|
+| ask_for_panels | ask_panels | "Chama" os painéis |
+| ask_for_gpanels | ask_gpanels | - |
+| make_local_panels | - | - |
+| make_local_gpanels | - | - |
+| Stack.send_controls | - | - |
