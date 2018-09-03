@@ -28,7 +28,7 @@
 | function initialize_mt_generator() | Variavel | full | state_succession | O nome da variavel não diz muito. Ela é responsavel por guardar o resultado da tecnica usada em Mercenne Twister, que chama-se state succession. |
 | function initialize_mt_generator() | Variavel | b | num_binary | A letra usada até tem sentido, mas é muito pobre de conteudo. A letra representa o numero na base binaria. |
 | function initialize_mt_generator() | Constante | 623 | DIMENCIONAL_EQUIDISTRIBUTION | Constante que representa a dimensão ou a quantidade de numeros aleatorios. |
-| function initialize_mt_generator() | Constante | 1812433253 | - | - |
+| function initialize_mt_generator() | Constante | 1812433253 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
 | function initialize_mt_generator() | Constante | 30 | BITS_30 | Constante que representa os bits usados para dar o shift. |
 | function initialize_mt_generator() | Constante | 32 | BITS_32 | Constante que representa a quantidade maxima de bits. |
 | function generate_mt() | Variavel | y | bits | Variavel com o nome nada significativo. Ela é responsavel por guardar os bits resultantes do calculo feito na tecnica mercenne twister. |
@@ -46,49 +46,49 @@
 | function extract_mt() | Constante | 11 | SHIFT_U | Constante que representa um parametro do mercenne twister. |
 | function extract_mt() | Constante | 7 | SHIFT_S | Constante que representa um parametro do mercenne twister. |
 | function extract_mt() | Constante | 0x9D2C5680 | SHIFT_B | Constante que representa um parametro do mercenne twister. |
-| function extract_mt() | Constante | 15 | SHIFT_T | - |
+| function extract_mt() | Constante | 15 | SHIFT_T | Contante que representa um parametro do mercenne twister. |
 | function extract_mt() | Constante | 0xEFC60000 | SHIFT_C | Constante que representa um parametro do mercenne twister. |
 | function extract_mt() | Constante | 18 | SHIFT_L | Constante que representa um parametro do mercenne twister. |
-| function seed_from_mt() | Constante | 50 | - | - |
+| function seed_from_mt() | Constante | 50 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
 | function seed_from_mt() | Constante | 256 | NUM_TERMS | Constante que representa o numero total de termos do algoritmo isaac. |
-| function mix() | Variavel | a | - | - |
-| function mix() | Variavel | b | - | - |
-| function mix() | Variavel | c | - | - |
-| function mix() | Variavel | d | - | - |
-| function mix() | Variavel | e | - | - |
-| function mix() | Variavel | f | - | - |
-| function mix() | Variavel | g | - | - |
-| function mix() | Variavel | h | - | - |
-| function mix() | Constante | 11 | - | - |
-| function mix() | Constante | 2 | - | - |
-| function mix() | Constante | 8 | - | - |
-| function mix() | Constante | 16 | - | - |
-| function mix() | Constante | 10 | - | - |
-| function mix() | Constante | 4 | - | - |
-| function mix() | Constante | 8 | - | - |
-| function mix() | Constante | 9 | - | - |
+| function mix() | Variavel | a | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar.|
+| function mix() | Variavel | b | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | c | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | d | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | e | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | f | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | g | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Variavel | h | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function mix() | Constante | 11 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 2 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 8 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 16 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 10 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 4 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 8 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function mix() | Constante | 9 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
 | function isaac() | Variavel | x | copy_memory | A variavel guarda o valor de mm, serve como uma auxiliar |
 | function isaac() | Variavel | y | memory_result | A variavel guarda o valor usado para preencher uma posição de mm |
-| function isaac() | Constante | 4 | - | - |
-| function isaac() | Constante | 13 | - | - |
-| function isaac() | Constante | 6 | - | - |
-| function isaac() | Constante | 2 | - | - |
-| function isaac() | Constante | 16 | - | - |
-| function isaac() | Constante | 128 | - | - |
-| function isaac() | Constante | 256 | - | - |
-| function isaac() | Constante | 10 | - | - |
-| function randinit() | Variavel | a | - | - |
-| function randinit() | Variavel | b | - | - |
-| function randinit() | Variavel | c | - | - |
-| function randinit() | Variavel | d | - | - |
-| function randinit() | Variavel | e | - | - |
-| function randinit() | Variavel | f | - | - |
-| function randinit() | Variavel | g | - | - |
-| function randinit() | Variavel | h | - | - |
-| function randinit() | Constante | 0x9e3779b9 | GOLDEN_RATIO |  |
-| function randinit() | Constante | 8 | - | - |
+| function isaac() | Constante | 4 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 13 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 6 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 2 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 16 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 128 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 256 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function isaac() | Constante | 10 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
+| function randinit() | Variavel | a | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | b | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | c | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | d | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | e | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | f | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | g | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Variavel | h | - | O nome da variavel é usado no algoritmo de isaac. O nome escolhido pelo autor do codigo já é um padrão usado, então resolvi não alterar. |
+| function randinit() | Constante | 0x9e3779b9 | GOLDEN_RATIO | Nome de constante usada como padrão dos codigos visto com a implementação do isaac. |
+| function randinit() | Constante | 8 | - | O valor da constante é usado nos algoritmos de isaac e não possui nenhuma explicação que possibilitou a troca. |
 | function randinit() | Variavel | randcnt | - | - |
-| function generate_isaac() | Variavel | entropy | - | - |
+| function generate_isaac() | Variavel | entropy | - | Nome de variavel boa, pois é usada em algoritmos da mesma natireza. |
 | function cs_random() | Variavel | min | - | - |
 | function cs_random() | Variavel | max | - | - |
 | function get_random() | - | - | - | - |
