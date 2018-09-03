@@ -5,3 +5,7 @@
 ## dkjson.lua - Variables and Methods
 
 [dkjson.lua](dkjson-variables)
+
+## globals.lua - Variables and Methods
+
+[globals.lua](globals-variables)
