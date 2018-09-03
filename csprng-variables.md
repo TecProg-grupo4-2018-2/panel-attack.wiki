@@ -1,3 +1,12 @@
+|Date|Version|Update|Author|
+|:--:|:----:|:-------:|:---:|
+|01/08/2018|0.1|Created Document|Davi Alves, Gabriel Ziegler|
+|02/08/2018|0.2|Add variables names|Davi Alves|
+|02/08/2018|0.3|Add scope to variables|Gabriel Ziegler|
+|02/08/2018|0.4|Add significant names and comment|Davi Alves|
+|02/08/2018|0.5|Add methods table|Gabriel Ziegler|
+
+
 | Escopo | Tipo | Nome | Nome Significativo | Comentario  |
 |:------:|:----:|:----:|:------------------:|:-----------:|
 | function toBinary() | Variavel | a | num_integer | A letra usada não possuia nenhum sentido. Ela é um numero na base decimal, inteiro passado para função|
@@ -83,3 +92,20 @@
 | function cs_random() | Variavel | min | - | - |
 | function cs_random() | Variavel | max | - | - |
 | function get_random() | - | - | - | - |
+
+## Métodos
+
+| Métodos |
+|:-------:|
+| toBinary |
+| fromBinary |
+| initialize_mt_generator |
+| generate_mt |
+| extract_mt |
+| seed_from_mt |
+| mix |
+| isaac |
+| randinit |
+| generate_isaac |
+| getRandom |
+| cs_random |
