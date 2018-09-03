@@ -6,10 +6,10 @@
 
 [dkjson.lua](dkjson-variables)
 
-## globals.lua - Variables and Methods
+## globals.lua - Variables
 
 [globals.lua](globals-variables)
 
-## server.lua - Variables and Methods
+## server.lua - Variables
 
 [server.lua](server-variables)
