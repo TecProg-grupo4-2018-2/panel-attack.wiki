@@ -6,14 +6,14 @@
 
 [dkjson.lua](dkjson-variables)
 
-## globals.lua - Variables
+## globals.lua - Variables and Methods
 
 [globals.lua](globals-variables)
 
-## server.lua - Variables
+## server.lua - Variables and Methods
 
 [server.lua](server-variables)
 
-## sound.lua - variables
+## sound.lua - variables and Methods
 
 [sound.lua](sound-variables)
