@@ -3,6 +3,8 @@
 |03/08/2018|0.1|Add variables list|Sara Silva|
 |03/08/2018|0.2|Add methods list|Sara Silva|
 
+**Observação:** Na lista de variáveis, os métodos da coluna escopo estão com os nomes originais
+
 | Escopo | Tipo | Nome | Nome Significativo | Comentario  |
 |:------:|:----:|:----:|:------------------:|:-----------:|
 | global | Arquivo | lfs  | - |Não há entendimento sobre o uso da palavra|
