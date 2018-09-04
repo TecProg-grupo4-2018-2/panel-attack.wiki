@@ -1,6 +1,7 @@
 |Date|Version|Update|Author|
 |:--:|:----:|:-------:|:---:|
-|02/08/2018|0.1|Created Document|Sara Silva|
+|02/08/2018|0.1|Add variables list|Sara Silva|
+|03/08/2018|0.2|Add methods list|Sara Silva|
 
 | Escopo | Tipo | Nome | Nome Significativo | Comentario  |
 |:------:|:----:|:----:|:------------------:|:-----------:|
