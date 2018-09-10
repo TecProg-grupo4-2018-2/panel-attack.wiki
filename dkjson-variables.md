@@ -53,44 +53,46 @@
 | function escapeutf8() | Variavel | highsur | - | - |
 | function escapeutf8() | Variavel | lowsur | - | - |
 | function addpair() | Variavel | kt | keytype | - |
-| function encode2() | Variavel | valtype | - | - |
-| function encode2() | Variavel | valmeta | - | - |
-| function encode2() | Variavel | valtojson | - | - |
+| function encode2() | Variavel | valtype | value_type | Tipo do valor passado |
+| function encode2() | Variavel | valmeta | value_meta_table | - |
+| function encode2() | Variavel | valtojson | value_to_json | - |
 | function encode2() | Variavel | state | - | - |
 | function encode2() | Variavel | ret | - | - |
 | function encode2() | Variavel | msg | - | - |
-| function encode2() | Variavel | metatype | - | - |
+| function encode2() | Variavel | s | value_string | Valor passado para string |
+| function encode2() | Variavel | metatype | meta_table_type | - |
 | function encode2() | Variavel | isa | - | formato JSON |
-| function encode2() | Variavel | n | - | - |
+| function encode2() | Variavel | n | len_value | - |
 | function encode2() | Variavel | prev | - | - |
 | function encode2() | Variavel | order | - | - |
 | function encode2() | Variavel | used | - | - |
-| function encode2() | Variavel | k | - | - |
-| function encode2() | Variavel | v | - | - |
+| function encode2() | Variavel | k | - | Abreviação usada para key |
+| function encode2() | Variavel | v | - | Abreviação usada para value |
 | function json.encode() | Variavel | oldbuffer | - | estado atual do buffer|
 | function json.encode() | Variavel | buffer | - | - |
 | function json.encode() | Variavel | ret | - | - |
 | function json.encode() | Variavel | msg | - | - |
 | function loc()| Variavel | line | - | - |
-| function loc()| Variavel | pos | - | - |
-| function loc()| Variavel | linepos | - | - |
+| function loc()| Variavel | pos | str_position | Posição da string |
+| function loc()| Variavel | linepos | line_position | Posição da linha onde está a string |
 | Global Dependencies | Variavel | escapechars | - | - |
-| function scanstring() | Variavel | lastpos | - | - |
+| function scanstring()| Variavel | pos | str_position | Posição da string |
+| function scanstring() | Variavel | lastpos | last_position | - |
+| function scanstring() | Variavel | nextpos | next_position | - |
 | function scanstring() | Variavel | buffer | - | - |
-| function scanstring() | Variavel | n | - | - |
-| function scanstring() | Variavel | nextpos | - | - |
+| function scanstring() | Variavel | n | idx | Index que localiza possição do buffer |
 | function scanstring() | Variavel | escchar | - | - |
 | function scanstring() | Variavel | value | - | - |
 | function scantable() | Variavel | len | - | - |
-| function scantable() | Variavel | tbl | - | - |
-| function scantable() | Variavel | n | - | - |
-| function scantable() | Variavel | pos | - | posição do iterador |
+| function scantable() | Variavel | tbl | table | Representa a table em lua |
+| function scantable() | Variavel | n | idx | Index que localiza a posição |
+| function scantable() | Variavel | pos | position | posição do iterador |
 | function scantable() | Variavel | val1 | scan1 | primeiro valor do scanvalue |
 | function scantable() | Variavel | err | - | - |
 | function scantable() | Variavel | val2 | scan2 | segundo valor do scanvalue |
 | function scanvalue() | Variavel | char | - | - |
-| function scanvalue() | Variavel | pstart | pos_start | - |
-| function scanvalue() | Variavel | pend | - | pos_end |
+| function scanvalue() | Variavel | pstart | position_start | - |
+| function scanvalue() | Variavel | pend | - | position_end |
 | function scanvalue() | Variavel | number | - | - |
 | function scanvalue() | Variavel | name | - | - |
 | function json.use_lpeg() | Variavel | g | lpeg | [lpeg library](http://www.inf.puc-rio.br/~roberto/lpeg/) |
